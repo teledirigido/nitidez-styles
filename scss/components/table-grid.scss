@@ -11,6 +11,14 @@
     box-shadow: none;
   }
 
+  // Tighter cells, for a table inside a card or a details.
+  &.table-grid--compressed {
+    .cell,
+    .row.header .cell {
+      padding: var(--space-1) var(--space-1-5);
+    }
+  }
+
   .row {
     display: table-row;
 
