@@ -64,4 +64,21 @@
       padding-bottom: var(--space-1);
     }
   }
+
+  &--has-no-shadow {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  &--compressed {
+
+    .cell {
+
+      & .label,
+      & .value {
+        padding-top: var(--space-0-5);
+        padding-bottom: var(--space-0-5);
+      }
+    }
+  }
 }
